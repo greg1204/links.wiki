@@ -4,6 +4,7 @@
 4. https://www.quora.com/How-do-hackers-attach-virus-to-files-like-jpg-files			
 5. https://security.stackexchange.com/questions/97856/can-simply-decompressing-a-jpeg-image-trigger-an-exploit   
 6. https://www.youtube.com/watch?v=1S0aBV-Waeo      
+
 1. https://www.boho.or.kr/data/secInfoView.do?bulletin_writing_sequence=27047
 2. https://www.boho.or.kr/data/secInfoView.do?bulletin_writing_sequence=30117
 3. https://blog.alyac.co.kr/2535
